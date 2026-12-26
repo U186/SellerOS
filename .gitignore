@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.db*
+*.key
+.env*
+photos/
+*.xlsx
+*.zip
+*.log
+prompt.txt
